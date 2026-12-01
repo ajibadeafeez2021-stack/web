@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: aquamarine;
+    background: wheat;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(70, 24, 177);
+    padding: 20px 8px;
+}
+.logo img{
+    width: 150px;
+}
+.links ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.links ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+.hamburger{
+    color: black;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+}
+@media screen and (max-width: 400px){
+nav{
+    padding: 20px 5%;
+}
+.links{
+    display: none;
+}
+.hamburger{
+    display: block;
+
+}
+}
+main{
+    min-height: 500px;
+    background-image: linear-gradient(
+        rgba(0,35, 65, 0.8),
+        rgba(0,35, 65, 0.8)),url(./milk.jpg);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        color: white;
+        padding: 80px 8%;
+        flex-direction: column;
+    
+}
+main h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    animation: fromLeft 2s ease-in;
+}
+main p{
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    animation: fromRight 2s ease-in-out;
+}
+main button{
+    display: inline-block;
+    outline: none;
+    border: none;
+    padding: 14px, 30px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 15px;
+    color: white;
+    background: rgb(78, 6, 173);
+}
+@keyframes fromRight {
+    from{
+        opacity: 0;
+        transform: translateX(600px);
+    }
+    To{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+main button{
+    display: inline-block;
+    outline: none;
+    border: none;
+    padding: 14px, 30px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 15px;
+    color: white;
+    background: rgb(78, 6, 173);
+}
+@keyframes fromLeft {
+    from{
+        opacity: 0;
+        transform: translateX(-600px);
+    }
+    To{
+        opacity: 1;
+        transform: translateX(o);
+    }
+}
